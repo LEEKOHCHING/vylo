@@ -1,0 +1,9 @@
+{
+  "chainId": 56,
+  "treasury": "0xef907a555cc24372f03e6f2aa0339314f65cdba0",
+  "usdt": "0x55d398326f99059ff775485246999027b3197955",
+  "tabby": "0x319558c8ad708dc42f45ab70eada4750d6c942d7",
+  "status": "deployed-user-reported",
+  "paymentReceiver": "0x1E49BC88dba7A186d8Cc5EC0EdE8B9fbF0cd8799",
+  "deploymentVerification": "not-independently-verified"
+}
